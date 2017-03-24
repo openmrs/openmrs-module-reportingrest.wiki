@@ -64,8 +64,8 @@ The response will include a "members" array that gives you the UUIDs of patients
 
 Example queries:
 
-`GET .../cohort/22c14ac5-9254-46b9-bff8-860a4eac2a38`
-`GET ...cohort/reporting.library.cohortDefinition.builtIn.atLeastAgeOnDate?minAge=15&effectiveDate=2017-01-01`
+* `GET .../cohort/22c14ac5-9254-46b9-bff8-860a4eac2a38`
+* `GET ...cohort/reporting.library.cohortDefinition.builtIn.atLeastAgeOnDate?minAge=15&effectiveDate=2017-01-01`
 
 #### `POST .../cohort`
 
