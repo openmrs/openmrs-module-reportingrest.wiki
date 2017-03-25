@@ -31,5 +31,5 @@ The API includes the following resources:
   * `reportdata` - evaluates a report
   * `reportRequest` - schedules a report to be evaluated (asynchronously)
 * **Ad Hoc Analysis**
-  * `adhocquery`
-  * `adhocdataset`
+  * `adhocquery` - evaluates an ad-hoc row-per-object dataset
+  * `adhocdataset` - saves an ad-hoc row-per-object dataset for use elsewhere in the reporting module
