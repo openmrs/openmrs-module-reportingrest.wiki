@@ -58,6 +58,11 @@ Sample response:
       ]
     }
 
+#### `GET .../definitionlibrary?q=dataSet`
+
+Lists Data Set Definitions in all definition libraries.
+_(Since 1.8.0)_
+
 #### `GET .../definitionlibrary?q=patientData`
 
 Lists Patient Data Definitions in all definition libraries.

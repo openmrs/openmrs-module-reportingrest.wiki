@@ -17,7 +17,7 @@ Searches for cohort definitions that contain `:text` in their name or descriptio
 
 #### `GET .../cohortDefinition/:uuid`
 
-Gets the cohort definitions with the given `:uuid`
+Gets the cohort definition with the given `:uuid`
 
 #### `POST .../cohortDefinition/:uuid`
 
@@ -53,12 +53,15 @@ Deletes the cohort definition with the given `:uuid` forever.
 
 Lets you evaluate cohort definitions, either built-in, saved, or specified on the fly.
 
+See [[Evaluated Resources]].
+
 #### `GET .../cohort/:uuid`
 #### `GET .../cohort/:definitionLibraryKey`
 
-Evaluates a built-in or saved cohort definition. You may specify either the UUID of a saved user-defined cohort definition or the key of a cohort definition in a definition library.
+Evaluates a built-in or saved cohort definition. You may specify it as:
 
-You may pass parameters to the evaluation context either as query parameters, or as fields in a JSON body.
+* the UUID of a saved user-defined definition
+* the key of a definition in a definition library
 
 The response will include a "members" array that gives you the UUIDs of patients matching the query. The results returned are not sufficient to display to an end-user; you will need to do a followup query to fetch details of the resulting patients to display. (In practice the resulting list may be large, and you probably only want to fetch display details for a few of the patients at a time.)
 
@@ -73,15 +76,7 @@ Evaluates a cohort definition specified on the fly in the POST body. The body sh
 
 ##### Serialized XML
 
-This API is very unintuitive and awkward and should be used as a last resort. (It is very powerful, and lets you evaluate any arbitrarily-complex query the reporting module supports.)
-
-You may specify _serialized XML_ as would be serialized by the ReportingSerializer class in the Reporting module. (The easiest way to produce this XML is to actually build the query in Java and use the reporting serializer to convert it to XML.)
-
-Example body:
-
-    {
-        "serializedXml": "<org.openmrs.module.reporting.cohort.definition.AgeCohortDefinition><maxAge>15</maxAge><maxAgeUnit>YEARS</maxAgeUnit><unknownAgeIncluded>false</unknownAgeIncluded></org.openmrs.module.reporting.cohort.definition.AgeCohortDefinition>"
-    }
+See [[Evaluated Resources#post-serialized-xml]]
 
 #### Sample evaluated cohort response:
 
