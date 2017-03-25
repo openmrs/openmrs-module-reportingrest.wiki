@@ -22,7 +22,7 @@ Only parameters defined by the definition you're trying to evaluate will be read
 
 ##### Query Parameters
 
-`GET .../cohort/:uuid?minAge=15` will set a `minAge` parameter with value `15` in the evaluation 
+`?minAge=15` will set a `minAge` parameter with value `15` in the evaluation 
 context.
 
 To set a collection-valued parameter, specify the query parameter multiple times, for example

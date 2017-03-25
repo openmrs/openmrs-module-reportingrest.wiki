@@ -63,9 +63,6 @@ Evaluates a built-in or saved dataset definition. You may specify it as:
 * the UUID of a saved user-defined definition
 * the key of a definition in a definition library _(since 1.8.0)_
 
-Example query:
-
-* `GET .../dataSet/171fccec-4bd0-41a8-b5f3-a93f54c40040`
 
 #### `GET .../dataSet/:uuidOrDefinitionKey?cohort=:cohort`
 #### `GET .../dataSet/:uuidOrDefinitionKey?cohort=:cohort&cohort.param=val`
@@ -78,11 +75,7 @@ Example:
  
 #### `POST .../dataSet`
 
-Evaluates a dataSet definition specified on the fly in the POST body. The body should be JSON, and may specify the query in a few different ways.
-
-##### Serialized XML
-
-See [[Evaluated Resources#post-serialized-xml]]
+Evaluates a dataSet definition specified on the fly in the POST body. See [[Evaluated Resources#post-serialized-xml]]
 
 #### Sample evaluated dataSet response:
 
