@@ -224,10 +224,11 @@ Evaluates a report definition specified on the fly in the POST body. See [[Evalu
 
 ## reportRequest
 
-Check on the queue and status of asynchronously-run reports. This includes both reports being run now, as well as 
-historical runs that haven't been cleared out yet.
+Check on the queue and status of asynchronously-run reports. This includes both reports being run now, as well as the past
+several days of runs that haven't been cleared out yet.
 
-(This resource's functionality is limited; you can only track requests and delete them, but not create or update them.)
+At present this resource's functionality is very limited; you can only track requests and delete them, but not create or
+update them.   
 
 #### `GET .../reportRequest?reportDefinition=:uuid`
 
